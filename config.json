@@ -1,0 +1,26 @@
+{
+    "alert_threshold": 0.8,
+    "twilio_enabled": false,
+    "twilio_account_sid": "your_account_sid_here",
+    "twilio_auth_token": "your_auth_token_here",
+    "twilio_from_number": "your_twilio_number",
+    "twilio_to_number": "recipient_number",
+    "camera_settings": {
+        "resolution": [1280, 720],
+        "fps": 30
+    },
+    "model_settings": {
+        "sequence_length": 16,
+        "input_shape": [224, 224, 3],
+        "confidence_threshold": 0.6
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "crime_detection.log"
+    },
+    "alert_settings": {
+        "suspicious_threshold": 0.7,
+        "violent_threshold": 0.8,
+        "cooldown_period": 60
+    }
+} 
